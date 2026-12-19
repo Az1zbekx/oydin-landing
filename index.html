@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Oydin | Hujjat va shartnomalarni soniyalarda tahlil qiling</title>
+  <meta name="description" content="Oydin biznes shartnomalari, hisob-fakturalar va yuridik hujjatlardagi xavfli bandlarni avtomatik aniqlab, aniq xulosa beruvchi AI platforma.">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Oydin bosh sahifasi">
+        <svg class="brand-mark" width="26" height="26" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <rect width="32" height="32" rx="8" fill="#0A1628"/>
+          <path d="M9 10.5C9 9.67157 9.67157 9 10.5 9H17.5C20.5376 9 23 11.4624 23 14.5V21.5C23 22.3284 22.3284 23 21.5 23H14.5C11.4624 23 9 20.5376 9 17.5V10.5Z" stroke="#3B82F6" stroke-width="2.25"/>
+          <circle cx="16" cy="16" r="3" fill="#F8FAFC"/>
+        </svg>
+        <span class="brand-wordmark">Oydin</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Asosiy navigatsiya">
+        <a href="#workflow">Ish jarayoni</a>
+        <a href="#features">Imkoniyatlar</a>
+        <a href="#pricing">Tariflar</a>
+        <a href="#faq">Savollar</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="header-cta" href="#early-access">Boshlash</a>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menyuni ochish">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobil navigatsiya" hidden>
+      <a href="#workflow">Ish jarayoni</a>
+      <a href="#features">Imkoniyatlar</a>
+      <a href="#pricing">Tariflar</a>
+      <a href="#faq">Savollar</a>
+      <a href="#early-access">Boshlash</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <h1 id="hero-title">Shartnoma xavflarini imzodan oldin ko‘ring</h1>
+          <p class="hero-subtitle">Oydin har bir hujjatdagi yashirin jarimalar, muddatlar va majburiyatlarni soniyalar ichida ajratib ko‘rsatadi.</p>
+          <a class="btn-primary" href="#early-access">Bepul sinab ko‘rish</a>
+        </div>
+
+        <div class="workbench" aria-label="Interaktiv hujjat tahlili oynasi">
+          <div class="workbench-topbar">
+            <div class="segmented-control" role="radiogroup" aria-label="Namuna hujjatni tanlang">
+              <label class="segment-option">
+                <input type="radio" name="doc-sample" value="service" checked>
+                <span>Xizmat shartnomasi</span>
+              </label>
+              <label class="segment-option">
+                <input type="radio" name="doc-sample" value="nda">
+                <span>Maxfiylik (NDA)</span>
+              </label>
+              <label class="segment-option">
+                <input type="radio" name="doc-sample" value="lease">
+                <span>Ofis ijarasi</span>
+              </label>
+            </div>
+            <div class="workbench-meta" id="workbench-meta">14 sahifa, o‘zbek va rus tillarida</div>
+          </div>
+
+          <div class="workbench-grid">
+            <div class="workbench-source">
+              <div class="panel-header">
+                <h2 class="panel-title" id="doc-heading">IT xizmatlar ko‘rsatish shartnomasi #418</h2>
+                <span class="panel-sub" id="doc-parties">Buyurtmachi va ijrochi o‘rtasidagi kelishuv</span>
+              </div>
+              <div class="clause-list" id="clause-list"></div>
+            </div>
+
+            <div class="workbench-output">
+              <div class="panel-header">
+                <h2 class="panel-title">Oydin xulosasi</h2>
+                <span class="panel-sub" id="risk-score-text">3 ta muhim eslatma aniqlandi</span>
+              </div>
+              <div class="insight-list" id="insight-list"></div>
+              <div class="summary-bar">
+                <div>
+                  <div class="summary-label">Tavsiya etilgan harakat</div>
+                  <div class="summary-value" id="recommended-action">5.2-banddagi jarima foizini qayta kelishing</div>
+                </div>
+                <div class="tabular-metric" id="analysis-time">1.8 sek</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="workflow-stage" id="workflow" aria-labelledby="workflow-title">
+      <div class="container workflow-grid">
+        <div class="workflow-intro">
+          <h2 id="workflow-title">Tartibsiz PDF fayllardan tayyor qarorgacha</h2>
+          <p class="section-body">Skanerlangan qog‘ozlar, Word fayllar va skrinshotlar bir xil aniqlikda o‘qiladi. Tizim har bir bandni korporativ qoidalar bilan solishtiradi va jamoangizga aniq xulosa tayyorlaydi.</p>
+          <ul class="workflow-steps">
+            <li>
+              <strong>Hujjatni yuklash</strong>
+              <span>PDF, DOCX yoki rasm ko‘rinishidagi faylni tashlang. Kirill va lotin yozuvlari birdek taniladi.</span>
+            </li>
+            <li>
+              <strong>Bandlar bo‘yicha tekshiruv</strong>
+              <span>To‘lov shartlari, kechikish jarimalari va bir tomonlama bekor qilish huquqi avtomatik belgilanadi.</span>
+            </li>
+            <li>
+              <strong>Jamoaviy tasdiqlash</strong>
+              <span>Yurist va moliya bo‘limiga faqat muhim o‘zgarishlar ro‘yxati yuboriladi.</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="architecture-diagram" aria-label="Hujjatni qayta ishlash sxemasi">
+          <svg viewBox="0 0 520 420" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Oydin tahlil arxitekturasi: kiruvchi hujjat, matn ajratish, xavf dvigateli va tayyor xulosa">
+            <rect x="1" y="1" width="518" height="418" rx="18" fill="#0F1F38" stroke="#1E3557" stroke-width="2"/>
+            <path d="M90 112H430" stroke="#1E3A66" stroke-width="1.5" stroke-dasharray="5 5"/>
+            <path d="M90 210H430" stroke="#1E3A66" stroke-width="1.5" stroke-dasharray="5 5"/>
+            <path d="M90 308H430" stroke="#1E3A66" stroke-width="1.5" stroke-dasharray="5 5"/>
+
+            <rect x="44" y="54" width="188" height="72" rx="12" fill="#14294A" stroke="#2D4F85" stroke-width="1.5"/>
+            <text x="64" y="84" fill="#F8FAFC" font-family="Plus Jakarta Sans, sans-serif" font-size="15" font-weight="700">1. Kiruvchi hujjat</text>
+            <text x="64" y="108" fill="#94A3B8" font-family="Plus Jakarta Sans, sans-serif" font-size="13">PDF, DOCX, skaner rasm</text>
+
+            <rect x="288" y="54" width="188" height="72" rx="12" fill="#14294A" stroke="#2D4F85" stroke-width="1.5"/>
+            <text x="308" y="84" fill="#F8FAFC" font-family="Plus Jakarta Sans, sans-serif" font-size="15" font-weight="700">2. OCR va tuzilma</text>
+            <text x="308" y="108" fill="#94A3B8" font-family="Plus Jakarta Sans, sans-serif" font-size="13">Bandlar va jadvallarni ajratish</text>
+
+            <path d="M232 90H282" stroke="#3B82F6" stroke-width="2.2" stroke-linecap="round"/>
+            <path d="M276 84L283 90L276 96" stroke="#3B82F6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+            <rect x="96" y="170" width="328" height="84" rx="14" fill="#1D4ED8"/>
+            <text x="122" y="205" fill="#FFFFFF" font-family="Plus Jakarta Sans, sans-serif" font-size="16" font-weight="700">3. Yuridik xavf dvigateli</text>
+            <text x="122" y="231" fill="#DBEAFE" font-family="Plus Jakarta Sans, sans-serif" font-size="14">Jarima, muddat va majburiyatlar tekshiruvi</text>
+
+            <path d="M382 126V150C382 156 377 160 371 160H260V166" stroke="#3B82F6" stroke-width="2.2" stroke-linecap="round"/>
+
+            <rect x="44" y="294" width="200" height="72" rx="12" fill="#14294A" stroke="#2D4F85" stroke-width="1.5"/>
+            <text x="64" y="324" fill="#F8FAFC" font-family="Plus Jakarta Sans, sans-serif" font-size="15" font-weight="700">Qisqa xulosa</text>
+            <text x="64" y="348" fill="#94A3B8" font-family="Plus Jakarta Sans, sans-serif" font-size="13">Rahbar uchun aniq hisobot</text>
+
+            <rect x="276" y="294" width="200" height="72" rx="12" fill="#14294A" stroke="#2D4F85" stroke-width="1.5"/>
+            <text x="296" y="324" fill="#F8FAFC" font-family="Plus Jakarta Sans, sans-serif" font-size="15" font-weight="700">Tuzatish taklifi</text>
+            <text x="296" y="348" fill="#94A3B8" font-family="Plus Jakarta Sans, sans-serif" font-size="13">Xavfsiz matn varianti</text>
+
+            <path d="M210 254V274H144V289" stroke="#3B82F6" stroke-width="2.2" stroke-linecap="round"/>
+            <path d="M310 254V274H376V289" stroke="#3B82F6" stroke-width="2.2" stroke-linecap="round"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section class="features-section" id="features" aria-labelledby="features-title">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="features-title">Kundalik ishda vaqtni tejaydigan imkoniyatlar</h2>
+          <p class="section-body">Har bir funksiya shartnomalarni tezroq kelishish va moliyaviy xatolarni kamaytirish uchun yaratilgan.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-item">
+            <h3>Ikki tilda bir xil aniqlik</h3>
+            <p>O‘zbek (lotin va kirill), rus hamda ingliz tillaridagi ikki ustunli shartnomalardagi tafovutlarni darhol topadi.</p>
+          </article>
+          <article class="feature-item">
+            <h3>Moliyaviy muddatlar kalendari</h3>
+            <p>Avtomatik uzayish sanalari, avans to‘lovlari va jarima hisoblanish muddatlarini jadvalga tushirib beradi.</p>
+          </article>
+          <article class="feature-item">
+            <h3>Shablon bilan solishtirish</h3>
+            <p>Kontragent yuborgan hujjatni kompaniyangizning tasdiqlangan shabloni bilan solishtirib, farqlarni ko‘rsatadi.</p>
+          </article>
+          <article class="feature-item">
+            <h3>Yopiq ma’lumotlar muhofazasi</h3>
+            <p>Yuklangan hujjatlar shifrlangan holda saqlanadi va umumiy AI modellarini o‘qitish uchun ishlatilmaydi.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="pricing-section" id="pricing" aria-labelledby="pricing-title">
+      <div class="container">
+        <div class="pricing-header">
+          <div>
+            <h2 id="pricing-title">Shaffof va tushunarli tariflar</h2>
+            <p class="section-body">Bepul boshlang, jamoangiz o‘sishi bilan kerakli rejaga o‘ting.</p>
+          </div>
+          <div class="segmented-control" role="radiogroup" aria-label="To'lov davri">
+            <label class="segment-option">
+              <input type="radio" name="billing-cycle" value="monthly" checked>
+              <span>Oylik to‘lov</span>
+            </label>
+            <label class="segment-option">
+              <input type="radio" name="billing-cycle" value="yearly">
+              <span>Yillik to‘lov (20% tejash)</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="pricing-grid">
+          <div class="pricing-tier">
+            <h3>Boshlang‘ich</h3>
+            <p class="tier-desc">Yakka tadbirkorlar va kichik loyihalarni sinab ko‘rish uchun.</p>
+            <div class="tier-price" data-monthly="$0" data-yearly="$0">$0</div>
+            <div class="tier-period">oyiga, karta talab qilinmaydi</div>
+            <ul class="tier-list">
+              <li>Oyiga 15 ta hujjat tahlili</li>
+              <li>PDF va Word formatlarini qo‘llash</li>
+              <li>Asosiy xavf va muddatlar ro‘yxati</li>
+            </ul>
+            <a class="tier-link" href="#early-access" data-select-plan="Boshlang‘ich">Rejani tanlash</a>
+          </div>
+
+          <div class="pricing-tier pricing-tier-featured">
+            <h3>Jamoa</h3>
+            <p class="tier-desc">Faol shartnomalar bilan ishlaydigan startup va o‘rta bizneslar uchun.</p>
+            <div class="tier-price" data-monthly="$29" data-yearly="$23">$29</div>
+            <div class="tier-period" id="team-period">oyiga, 5 nafar foydalanuvchi</div>
+            <ul class="tier-list">
+              <li>Oyiga 250 ta hujjat tahlili</li>
+              <li>Shablon bilan farqlarni solishtirish</li>
+              <li>Telegram va Slack bildirishnomalari</li>
+            </ul>
+            <a class="btn-primary tier-cta" href="#early-access" data-select-plan="Jamoa">Jamoa rejasini boshlash</a>
+          </div>
+
+          <div class="pricing-tier">
+            <h3>Korporativ</h3>
+            <p class="tier-desc">Katta yuridik bo‘limlar va ichki server talab qiluvchi tashkilotlar uchun.</p>
+            <div class="tier-price" data-monthly="Kelishuv" data-yearly="Kelishuv">Kelishuv</div>
+            <div class="tier-period">shaxsiy limit va API</div>
+            <ul class="tier-list">
+              <li>Cheksiz hujjat va shablonlar</li>
+              <li>On-premise yoki alohida bulut serveri</li>
+              <li>ERP va 1C tizimlari bilan integratsiya</li>
+            </ul>
+            <a class="tier-link" href="#early-access" data-select-plan="Korporativ">Suhbat belgilash</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq-section" id="faq" aria-labelledby="faq-title">
+      <div class="container faq-layout">
+        <div class="faq-intro">
+          <h2 id="faq-title">Ko‘p beriladigan savollar</h2>
+          <p class="section-body">Xavfsizlik, til qo‘llab-quvvatlashi va ulanish tartibi haqida asosiy javoblar.</p>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>Skanerlangan va muhr bosilgan hujjatlarni ham o‘qiydimi?</summary>
+            <p>Ha. Ichki OCR moduli skaner qilingan PDF va telefon kamerasida olingan rasmlardagi matnni ham ajratib olib, bandlar bo‘yicha tahlil qiladi.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Yuklangan shartnomalar maxfiyligi qanday ta’minlanadi?</summary>
+            <p>Barcha fayllar uzatish va saqlash jarayonida shifrlanadi. Mijozlarning hujjatlari hech qachon umumiy modellarni o‘qitish uchun ishlatilmaydi va istalgan vaqtda o‘chirilishi mumkin.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Oydin yurist o‘rnini bosadimi?</summary>
+            <p>Yo‘q. Tizim yurist va rahbarlarning qo‘l mehnatini qisqartiradi, xavfli bandlarni tezda topishga yordam beradi. Yakuniy huquqiy qarorni jamoangiz qabul qiladi.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Boshlash uchun kredit karta kiritish shartmi?</summary>
+            <p>Yo‘q. Boshlang‘ich bepul reja karta kiritmasdan ishga tushadi va har oyda 15 ta hujjatni to‘liq tekshirib ko‘rish imkonini beradi.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-section" id="early-access" aria-labelledby="cta-title">
+      <div class="container cta-grid">
+        <div class="cta-copy">
+          <h2 id="cta-title">Birinchi hujjatingizni bugun tekshiring</h2>
+          <p class="section-body">Elektron pochtangizni qoldiring. Sizga sinov muhitiga kirish havolasi va shablonlar to‘plamini yuboramiz.</p>
+        </div>
+
+        <form class="access-form" id="access-form" novalidate>
+          <div class="form-row">
+            <label for="user-email">Ishchi elektron pochta</label>
+            <input id="user-email" name="email" type="email" placeholder="ism@kompaniya.uz" required autocomplete="email">
+          </div>
+          <div class="form-row">
+            <label for="user-plan">Tanlangan reja</label>
+            <select id="user-plan" name="plan">
+              <option value="Boshlang‘ich">Boshlang‘ich ($0)</option>
+              <option value="Jamoa" selected>Jamoa ($29/oy)</option>
+              <option value="Korporativ">Korporativ</option>
+            </select>
+          </div>
+          <button class="btn-primary form-submit" type="submit">Kirish so‘rovini yuborish</button>
+          <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-wordmark">Oydin</span>
+        <p>Hujjat tahlili va shartnoma nazorati platformasi.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#workflow">Ish jarayoni</a>
+        <a href="#features">Imkoniyatlar</a>
+        <a href="#pricing">Tariflar</a>
+        <a href="#faq">Savollar</a>
+      </div>
+      <div class="footer-copy">© 2026 Oydin</div>
+    </div>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>
